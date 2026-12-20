@@ -1,0 +1,930 @@
+{
+  "company": "Phantoms Workspace",
+  "source": "https://www.phantomsworkspace.com/",
+  "chunk_count": 84,
+  "chunks": [
+    {
+      "chunk_id": "chunk_001",
+      "text": "1. Company Overview\n\n**Company Name:** Phantoms Workspace\n**Tagline:** Transforming businesses through cutting-edge digital solutions, scalable web applications, and innovative e-commerce platforms.\n**Type:** Digital agency / technology partner offering web development, e-commerce management, AI automation, digital marketing, SEO, graphic design, video editing, and app development.\n**Location:** Phantoms Workspace, Street 30, Zikariya Colony, Multan, Pakistan (Global Remote Operations).\n**Founded:** Over a decade of experience delivering enterprise-grade solutions (positions itself as an established, 10+ year agency).\n**Team Size:** 50+ engineers, designers, and strategists.\n**Website Sections:** Home, About, Clients, Services (8 service pages), Contact.\n**Website credit:** Powered by HAT tech media.",
+      "metadata": {
+        "source_page": "home",
+        "category": "company-info",
+        "service_name": null,
+        "section_title": "1. Company Overview",
+        "subsection_title": null
+      }
+    },
+    {
+      "chunk_id": "chunk_002",
+      "text": "1. Company Overview — Contact Information\n\n- Email: phantomsworkspace@gmail.com (also listed as @phantomsworkspace.com on some pages)\n- Phone / WhatsApp: +92 303-9770434\n- Secondary phone: +92 302-9635988\n- Address: Phantoms Workspace, Street 30, Zikariya Colony, Multan\n- Response time: Replies to emails within 24 hours\n- Business hours: Mon–Fri, 9AM–6PM\n- WhatsApp \"Get in Touch\" link: wa.me/923039770434\n- Contact form fields: First Name, Last Name, Email, Phone, Company, Website URL (optional), Service Needed (dropdown), Preferred Date, Preferred Time, Message",
+      "metadata": {
+        "source_page": "home",
+        "category": "contact-info",
+        "service_name": null,
+        "section_title": "1. Company Overview",
+        "subsection_title": "Contact Information"
+      }
+    },
+    {
+      "chunk_id": "chunk_003",
+      "text": "1. Company Overview — Core Services (8 total)\n\n1. Website Development\n2. App Development\n3. AI Automation\n4. SEO & Marketing\n5. Digital Marketing\n6. Graphic Designing\n7. Video Editing\n8. E-Commerce Management",
+      "metadata": {
+        "source_page": "home",
+        "category": "general",
+        "service_name": null,
+        "section_title": "1. Company Overview",
+        "subsection_title": "Core Services (8 total)"
+      }
+    },
+    {
+      "chunk_id": "chunk_004",
+      "text": "2. About Phantoms Workspace — Who They Are\n\nPhantoms Workspace describes itself as a trusted technology partner helping businesses modernize operations, scale online stores, and implement digital solutions. It was founded on the belief that technology should be a catalyst for business transformation, combining technical expertise with strategic insight. The agency crafts premium digital experiences using modern design approaches (animation, glassmorphism, responsive design), blending technology and artistry.",
+      "metadata": {
+        "source_page": "about",
+        "category": "company-info",
+        "service_name": null,
+        "section_title": "2. About Phantoms Workspace",
+        "subsection_title": "Who They Are"
+      }
+    },
+    {
+      "chunk_id": "chunk_005",
+      "text": "2. About Phantoms Workspace — Mission\n\nTo empower businesses of every size with enterprise-grade digital solutions — making cutting-edge technology accessible, affordable, and impactful for brands around the world.",
+      "metadata": {
+        "source_page": "about",
+        "category": "company-info",
+        "service_name": null,
+        "section_title": "2. About Phantoms Workspace",
+        "subsection_title": "Mission"
+      }
+    },
+    {
+      "chunk_id": "chunk_006",
+      "text": "2. About Phantoms Workspace — Vision\n\nTo become the most trusted digital partner for growth-focused businesses globally, and to be a global leader in e-commerce and digital transformation — a workspace where innovation, artistry, and business strategy converge.",
+      "metadata": {
+        "source_page": "about",
+        "category": "company-info",
+        "service_name": null,
+        "section_title": "2. About Phantoms Workspace",
+        "subsection_title": "Vision"
+      }
+    },
+    {
+      "chunk_id": "chunk_007",
+      "text": "2. About Phantoms Workspace — Story\n\nBorn from a shared passion for technology and design, Phantoms Workspace was founded to bridge the gap between technical excellence and creative brilliance, delivering experiences that move people and drive results.",
+      "metadata": {
+        "source_page": "about",
+        "category": "company-info",
+        "service_name": null,
+        "section_title": "2. About Phantoms Workspace",
+        "subsection_title": "Story"
+      }
+    },
+    {
+      "chunk_id": "chunk_008",
+      "text": "2. About Phantoms Workspace — Promise\n\nEvery project receives complete dedication. Success is measured by client growth, and the team aims to exceed client goals on every engagement.",
+      "metadata": {
+        "source_page": "about",
+        "category": "company-info",
+        "service_name": null,
+        "section_title": "2. About Phantoms Workspace",
+        "subsection_title": "Promise"
+      }
+    },
+    {
+      "chunk_id": "chunk_009",
+      "text": "2. About Phantoms Workspace — Core Values\n\n- **Innovation** — Pushing boundaries with creative solutions and emerging technology.\n- **Excellence** — Uncompromising quality in code, design, and decisions.\n- **Integrity** — Radical transparency, honesty, and ethical practices.\n- **Client Success** — Success measured exclusively by client results.\n- **Collaboration** — Acting as a true extension of the client's team.\n- **Continuous Growth** — Relentlessly evolving skills and tooling.\n- (Marketing-specific values also listed: Result-Driven, Data-Backed, Agile & Adaptable, Client Focus.)",
+      "metadata": {
+        "source_page": "about",
+        "category": "values",
+        "service_name": null,
+        "section_title": "2. About Phantoms Workspace",
+        "subsection_title": "Core Values"
+      }
+    },
+    {
+      "chunk_id": "chunk_010",
+      "text": "2. About Phantoms Workspace — Leadership Team\n\n**Muhammad Hamza — CEO & Founder**\nVisionary CEO of Phantoms Workspace. Guides the company's technology, business strategy, and digital trend direction. Quote: \"At Phantoms Workspace, our mission is to combine creativity, technology, and strategy to deliver real results. I believe in building strong teams, fostering innovation, and creating lasting value for every client we serve.\"\nCore strengths: Strategic Leadership & Vision, Digital Marketing Expertise, Client Relationship Management, Team Empowerment & Growth, Creative & Analytical Problem-Solving.\nFocus areas: Scaling businesses through digital innovation, long-term client success strategies, leading high-performance teams.\n\n**Wize Imran — Director**\nDescribed as the driving force behind Phantoms Workspace, shaping it into a trusted, high-performing agency. Quote: \"My goal is to create a workspace where creativity meets results. At Phantoms Workspace, we focus on real value, real teamwork, and real success for every client we work with.\"\nCore strengths: Strategic Thinking, Business Growth Expertise, Team Leadership, Client Success Focus, Innovation & Problem-Solving.\nFocus areas: Building a workspace where creativity meets results, delivering high-quality client-focused solutions, fostering innovation and team growth.",
+      "metadata": {
+        "source_page": "about",
+        "category": "leadership",
+        "service_name": null,
+        "section_title": "2. About Phantoms Workspace",
+        "subsection_title": "Leadership Team"
+      }
+    },
+    {
+      "chunk_id": "chunk_011",
+      "text": "2. About Phantoms Workspace — Team Expertise Areas\n\nE-Commerce, Web Development, Cloud, Automation, UI/UX, Marketing.",
+      "metadata": {
+        "source_page": "about",
+        "category": "general",
+        "service_name": null,
+        "section_title": "2. About Phantoms Workspace",
+        "subsection_title": "Team Expertise Areas"
+      }
+    },
+    {
+      "chunk_id": "chunk_012",
+      "text": "2. About Phantoms Workspace — Technologies Used (Company-wide)\n\nReact, Next.js, Node.js, MongoDB, Express, Shopify, WooCommerce, Stripe, TypeScript, Tailwind CSS, Three.js, AWS, Firebase, GraphQL, Docker, Figma.",
+      "metadata": {
+        "source_page": "about",
+        "category": "service-tools",
+        "service_name": null,
+        "section_title": "2. About Phantoms Workspace",
+        "subsection_title": "Technologies Used (Company-wide)"
+      }
+    },
+    {
+      "chunk_id": "chunk_013",
+      "text": "2. About Phantoms Workspace — General Company Process (5 stages)\n\n1. **Discovery & Strategy** — Understand goals, audience, and technical landscape.\n2. **Design & Development** — Pixel-precise design plus agile, scalable engineering.\n3. **Testing & Optimization** — QA, performance benchmarking, cross-device validation.\n4. **Launch** — Zero-downtime deployment with real-time monitoring.\n5. **Growth & Support** — Ongoing optimization, iteration, and 24/7 monitoring.",
+      "metadata": {
+        "source_page": "about",
+        "category": "service-process",
+        "service_name": null,
+        "section_title": "2. About Phantoms Workspace",
+        "subsection_title": "General Company Process (5 stages)"
+      }
+    },
+    {
+      "chunk_id": "chunk_014",
+      "text": "2. About Phantoms Workspace — Why Choose Phantoms Workspace\n\n- Industry Expertise across e-commerce, fintech, healthcare, and enterprise sectors.\n- Innovative Solutions using AI, cloud-native architecture, modern frameworks.\n- Dedicated Support with 24/7 availability and account managers.\n- Scalable Architecture built to grow with the business.\n- Security First — enterprise-grade security and compliance.\n- Proven Results — measurable ROI, exceeding client expectations.",
+      "metadata": {
+        "source_page": "about",
+        "category": "general",
+        "service_name": null,
+        "section_title": "2. About Phantoms Workspace",
+        "subsection_title": "Why Choose Phantoms Workspace"
+      }
+    },
+    {
+      "chunk_id": "chunk_015",
+      "text": "3. Clients & Social Proof — Overview\n\nPhantoms Workspace has served 200+ businesses across a decade, with over 85% of clients continuing as long-term partners. The agency has completed 150+ projects and generated $50M+ in client revenue across all verticals.",
+      "metadata": {
+        "source_page": "clients",
+        "category": "service-overview",
+        "service_name": null,
+        "section_title": "3. Clients & Social Proof",
+        "subsection_title": "Overview"
+      }
+    },
+    {
+      "chunk_id": "chunk_016",
+      "text": "3. Clients & Social Proof — Why Clients Choose Them\n\n- **Proven Track Record** — Over a decade of delivery, 150+ projects, measurable results.\n- **Innovation-Driven Solutions** — Latest AI, automation, and modern frameworks.\n- **Long-Term Partnerships** — 85%+ of clients stay long-term.\n- **Quality Assurance** — Multi-stage QA, testing, and code review before delivery.",
+      "metadata": {
+        "source_page": "clients",
+        "category": "general",
+        "service_name": null,
+        "section_title": "3. Clients & Social Proof",
+        "subsection_title": "Why Clients Choose Them"
+      }
+    },
+    {
+      "chunk_id": "chunk_017",
+      "text": "3. Clients & Social Proof — Industries Served\n\nE-Commerce & Retail, Finance & FinTech, SaaS & Technology, Healthcare & Wellness, Professional Services, Media & Entertainment.",
+      "metadata": {
+        "source_page": "clients",
+        "category": "general",
+        "service_name": null,
+        "section_title": "3. Clients & Social Proof",
+        "subsection_title": "Industries Served"
+      }
+    },
+    {
+      "chunk_id": "chunk_018",
+      "text": "3. Clients & Social Proof — Notable Marketplace/Brand Partners Mentioned\n\nAmazon, eBay, Shopify, Walmart, Etsy, plus general FinTech Co., SaaS Pro, RetailMax references.",
+      "metadata": {
+        "source_page": "clients",
+        "category": "general",
+        "service_name": null,
+        "section_title": "3. Clients & Social Proof",
+        "subsection_title": "Notable Marketplace/Brand Partners Mentioned"
+      }
+    },
+    {
+      "chunk_id": "chunk_019",
+      "text": "3. Clients & Social Proof — Client Testimonials\n\n- **Sarah Mitchell, CEO, LuxeCommerce Inc.** — Amazon presence transformed; revenue tripled/increased 340% within six months, conversion rate doubled, exceeded every KPI.\n- **James Chen, CTO, FinTech Solutions** — AI automation eliminated 60% of manual back-office work; ROI evident within 30 days.\n- **Emily Rodriguez, Director of Digital, RetailMax** — New website increased lead generation by 180% vs. previous site.\n- **Michael Thompson, Founder, AutoScale SaaS** — Praised professionalism and expertise of the Phantoms team.\n- **Priya Kapoor, Head of Marketing, HealthFirst** — Social media/SEO campaigns drove 420% YoY organic traffic growth.\n- **David Laurent, Managing Director, EuroStyle Media** — Praised quality and dedication compared to other agencies.\n- **James T., SaaS CEO** (Graphic Design) — Praised pitch deck/marketing materials as clean, strategic, and powerful.\n- **Zara K., SaaS Founder** (Web Development) — Site rebuilt in Next.js, load time cut from 4s to under 1s, conversion rate doubled.\n- **Ahmed R., Amazon Private Label Seller** (E-commerce) — Grew from $50k/mo to $150k/mo in 4 months with better margins.",
+      "metadata": {
+        "source_page": "clients",
+        "category": "testimonial",
+        "service_name": null,
+        "section_title": "3. Clients & Social Proof",
+        "subsection_title": "Client Testimonials"
+      }
+    },
+    {
+      "chunk_id": "chunk_020",
+      "text": "4. Service: Website Development — Overview\n\nPhantoms Workspace builds high-performance, secure, and visually engaging websites engineered for growth. Positioning: \"Your website is your digital storefront — if it's slow, hard to navigate, or outdated, you are actively losing revenue.\" They specialize in modern frameworks (React, Next.js, Node.js), optimizing for speed, SEO, and conversion.",
+      "metadata": {
+        "source_page": "service-web-dev",
+        "category": "service-overview",
+        "service_name": "Website Development",
+        "section_title": "4. Service: Website Development",
+        "subsection_title": "Overview"
+      }
+    },
+    {
+      "chunk_id": "chunk_021",
+      "text": "4. Service: Website Development — Key Offerings\n\n- Custom frontend development (React, Vue, Next.js)\n- Robust backend architecture (Node.js, Python, PostgreSQL)\n- Headless CMS integration (Sanity, Contentful, Strapi)\n- E-commerce development (Shopify Plus, custom platforms)",
+      "metadata": {
+        "source_page": "service-web-dev",
+        "category": "service-overview",
+        "service_name": "Website Development",
+        "section_title": "4. Service: Website Development",
+        "subsection_title": "Key Offerings"
+      }
+    },
+    {
+      "chunk_id": "chunk_022",
+      "text": "4. Service: Website Development — Technology Stack\n\nReact, Next.js, Vue, Node.js, Python, PostgreSQL, Tailwind CSS, TypeScript, Shopify Plus, Sanity, Contentful, Vercel, AWS. Also mentions Framer Motion for animation/micro-interactions.",
+      "metadata": {
+        "source_page": "service-web-dev",
+        "category": "service-tools",
+        "service_name": "Website Development",
+        "section_title": "4. Service: Website Development",
+        "subsection_title": "Technology Stack"
+      }
+    },
+    {
+      "chunk_id": "chunk_023",
+      "text": "4. Service: Website Development — Benefits/Features\n\n- Lightning Fast — optimized assets, caching, modern frameworks for sub-second load times\n- Mobile First — flawless responsive design\n- SEO Optimized — semantic HTML, structured data, SSR\n- Enterprise Security — protection from vulnerabilities, DDoS, breaches\n- Custom UI/UX — pixel-perfect tailored interfaces\n- Scalable Architecture — clean, maintainable codebases",
+      "metadata": {
+        "source_page": "service-web-dev",
+        "category": "service-overview",
+        "service_name": "Website Development",
+        "section_title": "4. Service: Website Development",
+        "subsection_title": "Benefits/Features"
+      }
+    },
+    {
+      "chunk_id": "chunk_024",
+      "text": "4. Service: Website Development — Process (4 steps)\n\n1. Discovery & UX — user journey mapping, wireframes, technical architecture\n2. UI Design — high-fidelity mockups\n3. Development — built in two-week agile sprints\n4. Testing & Launch — QA, load testing, SEO audits, deployment",
+      "metadata": {
+        "source_page": "service-web-dev",
+        "category": "service-process",
+        "service_name": "Website Development",
+        "section_title": "4. Service: Website Development",
+        "subsection_title": "Process (4 steps)"
+      }
+    },
+    {
+      "chunk_id": "chunk_025",
+      "text": "4. Service: Website Development — FAQs\n\n- **How long does a website take to build?** Most corporate/portfolio sites take 4-6 weeks; complex web apps or large e-commerce builds take 8-12 weeks.\n- Other listed (unanswered on page, follow up if asked): Do you build on WordPress? Will my site be mobile-friendly? Can you redesign an existing website? Do you provide hosting and maintenance? What's the pricing structure?",
+      "metadata": {
+        "source_page": "service-web-dev",
+        "category": "faq",
+        "service_name": "Website Development",
+        "section_title": "4. Service: Website Development",
+        "subsection_title": "FAQs"
+      }
+    },
+    {
+      "chunk_id": "chunk_026",
+      "text": "5. Service: App Development — Overview\n\nPhantoms Workspace builds high-performance native and cross-platform mobile and web apps — \"Native Performance. Seamless Experience.\" Delivers complete end-to-end solutions from concept to app store deployment.",
+      "metadata": {
+        "source_page": "service-app-dev",
+        "category": "service-overview",
+        "service_name": "App Development",
+        "section_title": "5. Service: App Development",
+        "subsection_title": "Overview"
+      }
+    },
+    {
+      "chunk_id": "chunk_027",
+      "text": "5. Service: App Development — Technology Stack\n\n- **Frontend:** React Native, Flutter, Swift, Kotlin\n- **Backend:** Node.js, Laravel, NestJS, Express\n- **Database:** MongoDB, PostgreSQL, Firebase, MySQL\n- **Cloud:** AWS, Google Cloud, Azure, DigitalOcean",
+      "metadata": {
+        "source_page": "service-app-dev",
+        "category": "service-tools",
+        "service_name": "App Development",
+        "section_title": "5. Service: App Development",
+        "subsection_title": "Technology Stack"
+      }
+    },
+    {
+      "chunk_id": "chunk_028",
+      "text": "5. Service: App Development — What's Included\n\nUI/UX Design, Native & Cross-Platform (iOS & Android) development, Backend Development, Admin Dashboard, Testing & QA, App Store Deployment, Support & Maintenance, Security Optimization.",
+      "metadata": {
+        "source_page": "service-app-dev",
+        "category": "service-overview",
+        "service_name": "App Development",
+        "section_title": "5. Service: App Development",
+        "subsection_title": "What's Included"
+      }
+    },
+    {
+      "chunk_id": "chunk_029",
+      "text": "5. Service: App Development — Features They Can Build\n\nAuthentication (OAuth & Biometrics), Payments (Stripe & Apple Pay), GPS Tracking (real-time location), Live Chat (Sockets & WebRTC), Notifications (Push & In-App), AI Integration (LLMs & Machine Learning), Analytics (user behavior tracking), Cloud Sync (offline capabilities).",
+      "metadata": {
+        "source_page": "service-app-dev",
+        "category": "service-overview",
+        "service_name": "App Development",
+        "section_title": "5. Service: App Development",
+        "subsection_title": "Features They Can Build"
+      }
+    },
+    {
+      "chunk_id": "chunk_030",
+      "text": "5. Service: App Development — Industries Served\n\nE-Commerce, Healthcare, Finance, Education, Logistics, Real Estate, Food Delivery, Fitness.",
+      "metadata": {
+        "source_page": "service-app-dev",
+        "category": "general",
+        "service_name": "App Development",
+        "section_title": "5. Service: App Development",
+        "subsection_title": "Industries Served"
+      }
+    },
+    {
+      "chunk_id": "chunk_031",
+      "text": "5. Service: App Development — Security & Performance\n\n256-bit AES encryption, End-to-End Encryption, Secure Authentication, GDPR Compliance, Performance Monitoring, Threat Protection.",
+      "metadata": {
+        "source_page": "service-app-dev",
+        "category": "general",
+        "service_name": "App Development",
+        "section_title": "5. Service: App Development",
+        "subsection_title": "Security & Performance"
+      }
+    },
+    {
+      "chunk_id": "chunk_032",
+      "text": "5. Service: App Development — Process (7 steps)\n\n1. Idea & Research\n2. Planning & Strategy\n3. UI/UX Design\n4. Development\n5. Testing & QA\n6. Launch (app store deployment)\n7. Growth & Support (post-launch optimization)",
+      "metadata": {
+        "source_page": "service-app-dev",
+        "category": "service-process",
+        "service_name": "App Development",
+        "section_title": "5. Service: App Development",
+        "subsection_title": "Process (7 steps)"
+      }
+    },
+    {
+      "chunk_id": "chunk_033",
+      "text": "5. Service: App Development — Post-Launch Support\n\nApp Store Optimization, Performance Monitoring (real-time crash analytics), Continuous Updates.",
+      "metadata": {
+        "source_page": "service-app-dev",
+        "category": "general",
+        "service_name": "App Development",
+        "section_title": "5. Service: App Development",
+        "subsection_title": "Post-Launch Support"
+      }
+    },
+    {
+      "chunk_id": "chunk_034",
+      "text": "6. Service: AI Automation — Overview\n\nPhantoms Workspace designs and deploys custom AI-powered automation solutions tailored to a business's specific processes, data, and objectives — without needing an in-house AI team. Positioning: \"Work Smarter. Scale Faster. Operate Leaner.\" / \"Other agencies give you tools. We build systems that think.\"",
+      "metadata": {
+        "source_page": "service-ai-automation",
+        "category": "service-overview",
+        "service_name": "AI Automation",
+        "section_title": "6. Service: AI Automation",
+        "subsection_title": "Overview"
+      }
+    },
+    {
+      "chunk_id": "chunk_035",
+      "text": "6. Service: AI Automation — Key Offerings\n\n- Custom LLM-powered chatbots and virtual assistants\n- Robotic Process Automation (RPA) for back-office efficiency\n- Predictive analytics and machine learning model deployment\n- AI-powered document processing and data extraction",
+      "metadata": {
+        "source_page": "service-ai-automation",
+        "category": "service-overview",
+        "service_name": "AI Automation",
+        "section_title": "6. Service: AI Automation",
+        "subsection_title": "Key Offerings"
+      }
+    },
+    {
+      "chunk_id": "chunk_036",
+      "text": "6. Service: AI Automation — Technology/Tools Used\n\nOpenAI, LangChain, n8n, Make.com, Zapier, Pinecone, Supabase, Claude API.",
+      "metadata": {
+        "source_page": "service-ai-automation",
+        "category": "service-tools",
+        "service_name": "AI Automation",
+        "section_title": "6. Service: AI Automation",
+        "subsection_title": "Technology/Tools Used"
+      }
+    },
+    {
+      "chunk_id": "chunk_037",
+      "text": "6. Service: AI Automation — Comparison: Phantoms vs Alternatives\n\n- **In-house AI team:** High salary/recruitment cost, months to onboard, limited skillset, turnover risk.\n- **Off-the-shelf tools:** Rigid features, manual setup required, siloed data, subscription creep.\n- **Phantoms Workspace:** Custom-built for specific workflows, deployed in weeks, integrates with existing stack, managed/scalable/self-improving.",
+      "metadata": {
+        "source_page": "service-ai-automation",
+        "category": "general",
+        "service_name": "AI Automation",
+        "section_title": "6. Service: AI Automation",
+        "subsection_title": "Comparison: Phantoms vs Alternatives"
+      }
+    },
+    {
+      "chunk_id": "chunk_038",
+      "text": "6. Service: AI Automation — Benefits/Features\n\nIntelligent Chatbots (24/7 LLM-powered support/lead qualification), Machine Learning Models (custom-trained for prediction/classification), Process Automation (end-to-end workflow automation), Predictive Analytics, Secure AI Deployment (privacy controls, audit trails, compliance), Continuous Learning (self-improving systems).",
+      "metadata": {
+        "source_page": "service-ai-automation",
+        "category": "service-overview",
+        "service_name": "AI Automation",
+        "section_title": "6. Service: AI Automation",
+        "subsection_title": "Benefits/Features"
+      }
+    },
+    {
+      "chunk_id": "chunk_039",
+      "text": "6. Service: AI Automation — Case Study Results (by industry)\n\n- **E-commerce:** Reduced 500+ daily inquiries problem → 68% fewer support tickets escalated to humans within 30 days.\n- **SaaS:** Reduced 15 hrs/week manual lead qualification → 3x lead qualification speed, zero manual data entry.\n- **Healthcare:** Reduced 4-day patient onboarding → 90% faster onboarding (4 days to 4 hours).",
+      "metadata": {
+        "source_page": "service-ai-automation",
+        "category": "general",
+        "service_name": "AI Automation",
+        "section_title": "6. Service: AI Automation",
+        "subsection_title": "Case Study Results (by industry)"
+      }
+    },
+    {
+      "chunk_id": "chunk_040",
+      "text": "6. Service: AI Automation — Process (4 steps)\n\n1. Process Audit — map workflows, identify automation opportunities, quantify ROI\n2. Solution Design — choose models, data pipelines, integration points\n3. Build & Train — develop and validate with client data\n4. Deploy & Monitor — controlled rollout, real-time monitoring, bias detection",
+      "metadata": {
+        "source_page": "service-ai-automation",
+        "category": "service-process",
+        "service_name": "AI Automation",
+        "section_title": "6. Service: AI Automation",
+        "subsection_title": "Process (4 steps)"
+      }
+    },
+    {
+      "chunk_id": "chunk_041",
+      "text": "6. Service: AI Automation — FAQs\n\n- **We're not a tech company, can we use this?** Yes — designed to integrate into existing workflows with no coding required from the client; Phantoms handles architecture, deployment, and maintenance.\n- Other listed (follow up if asked): How long does implementation take? Is our data secure? Do you provide ongoing support? Can this integrate with our existing tools? What makes your AI solutions different?",
+      "metadata": {
+        "source_page": "service-ai-automation",
+        "category": "faq",
+        "service_name": "AI Automation",
+        "section_title": "6. Service: AI Automation",
+        "subsection_title": "FAQs"
+      }
+    },
+    {
+      "chunk_id": "chunk_042",
+      "text": "7. Service: SEO & Marketing — Overview\n\nData-driven SEO and marketing focused on visibility, high-intent traffic, and conversion. Positioning: \"Rank Higher. Convert Better. Grow Faster.\" SEO is framed as building sustainable digital authority, not just rankings — combining technical excellence with content strategy to dominate SERPs.",
+      "metadata": {
+        "source_page": "service-seo",
+        "category": "service-overview",
+        "service_name": "SEO & Marketing",
+        "section_title": "7. Service: SEO & Marketing",
+        "subsection_title": "Overview"
+      }
+    },
+    {
+      "chunk_id": "chunk_043",
+      "text": "7. Service: SEO & Marketing — Key Offerings\n\n- Comprehensive technical SEO audits and on-page optimization\n- Backlink acquisition campaigns targeting high-authority domains\n- Local SEO for brick-and-mortar and service-area businesses\n- Content marketing strategy aligned with search intent",
+      "metadata": {
+        "source_page": "service-seo",
+        "category": "service-overview",
+        "service_name": "SEO & Marketing",
+        "section_title": "7. Service: SEO & Marketing",
+        "subsection_title": "Key Offerings"
+      }
+    },
+    {
+      "chunk_id": "chunk_044",
+      "text": "7. Service: SEO & Marketing — Benefits/Features\n\nTechnical SEO Mastery (site speed, Core Web Vitals, schema markup, crawlability), Keyword Strategy (high-intent, low-competition keywords), Data-Driven Decisions, Conversion Rate Optimization (landing pages/CTAs), Local & International SEO, Reputation Management.",
+      "metadata": {
+        "source_page": "service-seo",
+        "category": "service-overview",
+        "service_name": "SEO & Marketing",
+        "section_title": "7. Service: SEO & Marketing",
+        "subsection_title": "Benefits/Features"
+      }
+    },
+    {
+      "chunk_id": "chunk_045",
+      "text": "7. Service: SEO & Marketing — Tools Used\n\nGoogle Analytics, Google Search Console, Ahrefs, SEMrush, Screaming Frog, HubSpot, OpenAI, Claude, Notion.",
+      "metadata": {
+        "source_page": "service-seo",
+        "category": "service-tools",
+        "service_name": "SEO & Marketing",
+        "section_title": "7. Service: SEO & Marketing",
+        "subsection_title": "Tools Used"
+      }
+    },
+    {
+      "chunk_id": "chunk_046",
+      "text": "7. Service: SEO & Marketing — Process (4 steps)\n\n1. Deep Audit — site, competitor, and keyword analysis\n2. Strategy Blueprint — custom roadmap for goals/timeline/budget\n3. Execution — technical fixes, content, link building, on-page optimization (simultaneous)\n4. Monitor & Scale — continuous tracking, reporting, iteration",
+      "metadata": {
+        "source_page": "service-seo",
+        "category": "service-process",
+        "service_name": "SEO & Marketing",
+        "section_title": "7. Service: SEO & Marketing",
+        "subsection_title": "Process (4 steps)"
+      }
+    },
+    {
+      "chunk_id": "chunk_047",
+      "text": "7. Service: SEO & Marketing — Service Standards\n\nDedicated Account Manager, Weekly Strategy Calls, Transparent Communication, Detailed Reporting, Fast Response Times, Continuous Optimization.",
+      "metadata": {
+        "source_page": "service-seo",
+        "category": "general",
+        "service_name": "SEO & Marketing",
+        "section_title": "7. Service: SEO & Marketing",
+        "subsection_title": "Service Standards"
+      }
+    },
+    {
+      "chunk_id": "chunk_048",
+      "text": "7. Service: SEO & Marketing — FAQ\n\n- **How long does it take to see results from digital marketing?** Results vary by strategy. SEO typically takes 3-6 months to show significant organic growth; paid advertising (PPC) can generate traffic/leads within the first few weeks.\n- Other listed (follow up if asked): Do you provide custom packages? What platforms do you advertise on? Is there a setup fee?",
+      "metadata": {
+        "source_page": "service-seo",
+        "category": "faq",
+        "service_name": "SEO & Marketing",
+        "section_title": "7. Service: SEO & Marketing",
+        "subsection_title": "FAQ"
+      }
+    },
+    {
+      "chunk_id": "chunk_049",
+      "text": "8. Service: Digital Marketing — Overview\n\nFull-funnel digital marketing spanning social media, email automation, and paid ads, building integrated marketing ecosystems that turn audiences into advocates and revenue drivers. Positioning: \"Reach. Engage. Convert. Retain.\"",
+      "metadata": {
+        "source_page": "service-digital-marketing",
+        "category": "service-overview",
+        "service_name": "Digital Marketing",
+        "section_title": "8. Service: Digital Marketing",
+        "subsection_title": "Overview"
+      }
+    },
+    {
+      "chunk_id": "chunk_050",
+      "text": "8. Service: Digital Marketing — Platforms/Ecosystem Used\n\n- **Social Media:** Facebook, Instagram, LinkedIn, TikTok, YouTube\n- **Advertising:** Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Ads\n- **Analytics & Tracking:** Google Analytics, Google Tag Manager, Looker Studio, Hotjar, Microsoft Clarity\n- **Email & Automation:** Mailchimp, Brevo, HubSpot, ActiveCampaign, Klaviyo\n- **SEO & Research:** SEMrush, Ahrefs, Ubersuggest, Moz, Google Search Console",
+      "metadata": {
+        "source_page": "service-digital-marketing",
+        "category": "service-tools",
+        "service_name": "Digital Marketing",
+        "section_title": "8. Service: Digital Marketing",
+        "subsection_title": "Platforms/Ecosystem Used"
+      }
+    },
+    {
+      "chunk_id": "chunk_051",
+      "text": "8. Service: Digital Marketing — What Clients Receive\n\nCustom Marketing Strategy, Social Media Management, Paid Ads Management, Content Creation & Calendar, Email Marketing & Automation, Audience Research & Targeting, Conversion Rate Optimization, Monthly Reports & Insights, Dedicated Account Manager, Real-time Performance Dashboard.",
+      "metadata": {
+        "source_page": "service-digital-marketing",
+        "category": "service-overview",
+        "service_name": "Digital Marketing",
+        "section_title": "8. Service: Digital Marketing",
+        "subsection_title": "What Clients Receive"
+      }
+    },
+    {
+      "chunk_id": "chunk_052",
+      "text": "8. Service: Digital Marketing — Why Phantoms Outperforms\n\nData-Driven Strategies, AI-Powered Optimization (real-time campaign optimization via AI tools), Transparent Reporting, Dedicated Experts, ROI Focused (measurable results, not vanity metrics).",
+      "metadata": {
+        "source_page": "service-digital-marketing",
+        "category": "general",
+        "service_name": "Digital Marketing",
+        "section_title": "8. Service: Digital Marketing",
+        "subsection_title": "Why Phantoms Outperforms"
+      }
+    },
+    {
+      "chunk_id": "chunk_053",
+      "text": "8. Service: Digital Marketing — Process (5 steps)\n\n1. Discovery & Research — market, audience, competitor analysis\n2. Strategy & Planning — custom strategy with clear goals\n3. Execute & Launch — campaigns across channels\n4. Optimize & Analyse — monitor, test, optimize\n5. Scale & Grow — scale what works, maximize ROI",
+      "metadata": {
+        "source_page": "service-digital-marketing",
+        "category": "service-process",
+        "service_name": "Digital Marketing",
+        "section_title": "8. Service: Digital Marketing",
+        "subsection_title": "Process (5 steps)"
+      }
+    },
+    {
+      "chunk_id": "chunk_054",
+      "text": "8. Service: Digital Marketing — Industries Served\n\nE-Commerce, SaaS, Healthcare, Education, Finance, Real Estate, Startups, Local Business.",
+      "metadata": {
+        "source_page": "service-digital-marketing",
+        "category": "general",
+        "service_name": "Digital Marketing",
+        "section_title": "8. Service: Digital Marketing",
+        "subsection_title": "Industries Served"
+      }
+    },
+    {
+      "chunk_id": "chunk_055",
+      "text": "8. Service: Digital Marketing — Case Study Snapshot (E-Commerce Brand)\n\nChallenge: Low traffic and poor ROAS. Solution: Full-funnel marketing strategy (paid ads, email automation, CRO). Results included traffic increase, improved ROAS, and reduced CAC (specific percentages shown as dynamic counters on the live site).",
+      "metadata": {
+        "source_page": "service-digital-marketing",
+        "category": "general",
+        "service_name": "Digital Marketing",
+        "section_title": "8. Service: Digital Marketing",
+        "subsection_title": "Case Study Snapshot (E-Commerce Brand)"
+      }
+    },
+    {
+      "chunk_id": "chunk_056",
+      "text": "8. Service: Digital Marketing — Service Standards\n\nDedicated Account Manager, Weekly Strategy Calls, Real-time Reporting, Fast Response Times, Enterprise-grade Security, Continuous Optimization.",
+      "metadata": {
+        "source_page": "service-digital-marketing",
+        "category": "general",
+        "service_name": "Digital Marketing",
+        "section_title": "8. Service: Digital Marketing",
+        "subsection_title": "Service Standards"
+      }
+    },
+    {
+      "chunk_id": "chunk_057",
+      "text": "8. Service: Digital Marketing — FAQ\n\n- **How long does it take to see results?** Paid campaigns often yield initial results within the first month. Organic strategies like SEO and Content Marketing typically take 3-6 months to build sustainable momentum; timelines are set during the discovery phase.\n- Other listed (follow up if asked): What platforms do you specialize in? Will I own my ad accounts and data? Do you offer custom packages? Can you work with my in-house team?",
+      "metadata": {
+        "source_page": "service-digital-marketing",
+        "category": "faq",
+        "service_name": "Digital Marketing",
+        "section_title": "8. Service: Digital Marketing",
+        "subsection_title": "FAQ"
+      }
+    },
+    {
+      "chunk_id": "chunk_058",
+      "text": "9. Service: Video Editing — Overview\n\nProfessional video production and post-production turning raw footage into polished, high-engagement content. Positioning: \"Every Frame Tells Your Story.\" Covers everything from corporate brand films to social reels and cinematic product videos.",
+      "metadata": {
+        "source_page": "service-video-editing",
+        "category": "service-overview",
+        "service_name": "Video Editing",
+        "section_title": "9. Service: Video Editing",
+        "subsection_title": "Overview"
+      }
+    },
+    {
+      "chunk_id": "chunk_059",
+      "text": "9. Service: Video Editing — Video Types Created\n\nCommercial Ads, Social Media Reels, YouTube Videos, Corporate Videos, Educational Content, Product Videos, Gaming Content, Podcasts.",
+      "metadata": {
+        "source_page": "service-video-editing",
+        "category": "general",
+        "service_name": "Video Editing",
+        "section_title": "9. Service: Video Editing",
+        "subsection_title": "Video Types Created"
+      }
+    },
+    {
+      "chunk_id": "chunk_060",
+      "text": "9. Service: Video Editing — What's Included\n\nProfessional Editing, Color Grading, Motion Graphics, Sound Design, Background Music (licensed tracks), Subtitles & Captions, Platform Optimization (16:9, 9:16, 1:1 exports), Multiple Revisions.",
+      "metadata": {
+        "source_page": "service-video-editing",
+        "category": "service-overview",
+        "service_name": "Video Editing",
+        "section_title": "9. Service: Video Editing",
+        "subsection_title": "What's Included"
+      }
+    },
+    {
+      "chunk_id": "chunk_061",
+      "text": "9. Service: Video Editing — Editing Styles Offered\n\nCinematic, High-Energy Reels, Corporate, Gaming, Documentary, Commercial Ads.",
+      "metadata": {
+        "source_page": "service-video-editing",
+        "category": "general",
+        "service_name": "Video Editing",
+        "section_title": "9. Service: Video Editing",
+        "subsection_title": "Editing Styles Offered"
+      }
+    },
+    {
+      "chunk_id": "chunk_062",
+      "text": "9. Service: Video Editing — Industries Served\n\nE-Commerce, Healthcare, Education, Corporate, Real Estate, Gaming, Influencers, Finance.",
+      "metadata": {
+        "source_page": "service-video-editing",
+        "category": "general",
+        "service_name": "Video Editing",
+        "section_title": "9. Service: Video Editing",
+        "subsection_title": "Industries Served"
+      }
+    },
+    {
+      "chunk_id": "chunk_063",
+      "text": "9. Service: Video Editing — Service Standards\n\nFast Turnaround, Pixel Perfect Delivery, Multiple Revisions, Creative Direction, Performance Focused editing, Premium Quality Control.",
+      "metadata": {
+        "source_page": "service-video-editing",
+        "category": "general",
+        "service_name": "Video Editing",
+        "section_title": "9. Service: Video Editing",
+        "subsection_title": "Service Standards"
+      }
+    },
+    {
+      "chunk_id": "chunk_064",
+      "text": "9. Service: Video Editing — Process (4 steps)\n\n1. Creative Brief — align on vision, audience, tone, platform requirements\n2. Assembly Edit — organize footage, build narrative, rough cut for feedback\n3. Polish & Refine — color grading, motion graphics, sound design, fine-cut editing\n4. Delivery — final export in all formats with quality review and platform optimization",
+      "metadata": {
+        "source_page": "service-video-editing",
+        "category": "service-process",
+        "service_name": "Video Editing",
+        "section_title": "9. Service: Video Editing",
+        "subsection_title": "Process (4 steps)"
+      }
+    },
+    {
+      "chunk_id": "chunk_065",
+      "text": "10. Service: Graphic Designing — Overview\n\nBold brand identities, marketing collateral, and digital assets crafted to communicate brand value instantly. Positioning: \"Design That Commands Attention.\" Philosophy: \"Design isn't art. It's strategy wearing a beautiful face\" — every design decision (color psychology, visual hierarchy) is made to drive engagement and conversion.",
+      "metadata": {
+        "source_page": "service-graphic-design",
+        "category": "service-overview",
+        "service_name": "Graphic Designing",
+        "section_title": "10. Service: Graphic Designing",
+        "subsection_title": "Overview"
+      }
+    },
+    {
+      "chunk_id": "chunk_066",
+      "text": "10. Service: Graphic Designing — Tools Used\n\nAdobe Illustrator, Photoshop, Figma, After Effects, Premiere Pro, Canva Pro, Blender, Spline.",
+      "metadata": {
+        "source_page": "service-graphic-design",
+        "category": "service-tools",
+        "service_name": "Graphic Designing",
+        "section_title": "10. Service: Graphic Designing",
+        "subsection_title": "Tools Used"
+      }
+    },
+    {
+      "chunk_id": "chunk_067",
+      "text": "10. Service: Graphic Designing — Key Offerings\n\n- Full brand identity systems (logo, color palette, typography, guidelines)\n- Print and digital marketing collateral (brochures, banners, presentations)\n- Social media graphic templates and content systems\n- UI component design and design system creation",
+      "metadata": {
+        "source_page": "service-graphic-design",
+        "category": "service-overview",
+        "service_name": "Graphic Designing",
+        "section_title": "10. Service: Graphic Designing",
+        "subsection_title": "Key Offerings"
+      }
+    },
+    {
+      "chunk_id": "chunk_068",
+      "text": "10. Service: Graphic Designing — Benefits/Features\n\nBrand Identity Design, Marketing Materials, Social Media Graphics, Packaging Design, Motion & Animation (animated logos/GIFs), Design Systems (scalable, documented).",
+      "metadata": {
+        "source_page": "service-graphic-design",
+        "category": "service-overview",
+        "service_name": "Graphic Designing",
+        "section_title": "10. Service: Graphic Designing",
+        "subsection_title": "Benefits/Features"
+      }
+    },
+    {
+      "chunk_id": "chunk_069",
+      "text": "10. Service: Graphic Designing — Design Philosophy Stats\n\n- 7 seconds to form a first brand impression\n- 93% of purchase decisions based on visual appearance\n- 23% revenue increase from consistent branding",
+      "metadata": {
+        "source_page": "service-graphic-design",
+        "category": "general",
+        "service_name": "Graphic Designing",
+        "section_title": "10. Service: Graphic Designing",
+        "subsection_title": "Design Philosophy Stats"
+      }
+    },
+    {
+      "chunk_id": "chunk_070",
+      "text": "10. Service: Graphic Designing — Process (4 steps)\n\n1. Brand Discovery — vision, audience, competitive landscape, brand personality\n2. Concept Development — multiple creative directions presented\n3. Refinement — iterative feedback cycles\n4. Delivery & Guidelines — final files plus brand guidelines",
+      "metadata": {
+        "source_page": "service-graphic-design",
+        "category": "service-process",
+        "service_name": "Graphic Designing",
+        "section_title": "10. Service: Graphic Designing",
+        "subsection_title": "Process (4 steps)"
+      }
+    },
+    {
+      "chunk_id": "chunk_071",
+      "text": "10. Service: Graphic Designing — Deliverables\n\nSource files (AI, PSD, Figma), Brand guidelines PDF, Social media kit, Print-ready files, Unlimited revisions during project, 30-day post-delivery support, Commercial usage rights, Multiple format exports (PNG, SVG, WebP, PDF).",
+      "metadata": {
+        "source_page": "service-graphic-design",
+        "category": "general",
+        "service_name": "Graphic Designing",
+        "section_title": "10. Service: Graphic Designing",
+        "subsection_title": "Deliverables"
+      }
+    },
+    {
+      "chunk_id": "chunk_072",
+      "text": "11. Service: E-Commerce Management — Overview\n\nFull-service e-commerce operations management — listings, inventory, ads, and support — so brands can focus on growth. Positioning: \"List. Optimize. Sell. Scale.\" Phantoms Workspace acts as a client's dedicated e-commerce team.",
+      "metadata": {
+        "source_page": "service-ecommerce",
+        "category": "service-overview",
+        "service_name": "E-Commerce Management",
+        "section_title": "11. Service: E-Commerce Management",
+        "subsection_title": "Overview"
+      }
+    },
+    {
+      "chunk_id": "chunk_073",
+      "text": "11. Service: E-Commerce Management — Platforms Managed\n\nAmazon, eBay, Etsy, Walmart, Shopify, TikTok Shop, Noon, Daraz.",
+      "metadata": {
+        "source_page": "service-ecommerce",
+        "category": "service-tools",
+        "service_name": "E-Commerce Management",
+        "section_title": "11. Service: E-Commerce Management",
+        "subsection_title": "Platforms Managed"
+      }
+    },
+    {
+      "chunk_id": "chunk_074",
+      "text": "11. Service: E-Commerce Management — Key Offerings\n\n- Multi-marketplace management (Amazon, eBay, Etsy, Walmart, Shopify)\n- Product listing optimization with SEO-rich content and A+ pages\n- Amazon PPC, Sponsored Brand, and Display advertising management\n- Inventory forecasting, reorder planning, and FBA management",
+      "metadata": {
+        "source_page": "service-ecommerce",
+        "category": "service-overview",
+        "service_name": "E-Commerce Management",
+        "section_title": "11. Service: E-Commerce Management",
+        "subsection_title": "Key Offerings"
+      }
+    },
+    {
+      "chunk_id": "chunk_075",
+      "text": "11. Service: E-Commerce Management — Benefits/Features\n\nMarketplace Mastery, Listing Optimization (SEO titles/bullets/descriptions/A+ content), PPC Advertising (bid optimization for ROAS/ACoS), Review Management, Sales Analytics, Inventory Management (forecasting, reorder triggers).",
+      "metadata": {
+        "source_page": "service-ecommerce",
+        "category": "service-overview",
+        "service_name": "E-Commerce Management",
+        "section_title": "11. Service: E-Commerce Management",
+        "subsection_title": "Benefits/Features"
+      }
+    },
+    {
+      "chunk_id": "chunk_076",
+      "text": "11. Service: E-Commerce Management — Platform-Specific Expertise\n\n- **Amazon:** FBA/FBM inventory forecasting, A+ Content & Brand Store optimization, Sponsored Products/Brands/Display ads. Key metric: 2.1M+ units moved via FBA. Strategy: deep A+ Content creation, exact-match PPC bidding, strategic pricing for Buy Box dominance.\n- **Walmart Marketplace:** WFS application processes, organic listing SEO, Walmart Connect ad scaling — targeted for lower seller saturation and high visibility for early adopters.\n- **eBay & Etsy:** Dynamic pricing matrices, Promoted Listings (Standard & Advanced), cross-border operational frameworks.\n- **Shopify / Direct-to-Consumer:** Custom storefronts, CRO optimization, targeted social traffic via Meta and Google — for brand control and margin maximization.",
+      "metadata": {
+        "source_page": "service-ecommerce",
+        "category": "service-tools",
+        "service_name": "E-Commerce Management",
+        "section_title": "11. Service: E-Commerce Management",
+        "subsection_title": "Platform-Specific Expertise"
+      }
+    },
+    {
+      "chunk_id": "chunk_077",
+      "text": "11. Service: E-Commerce Management — Process (4 steps)\n\n1. Account Audit — review listings, ad performance, pricing, competitors\n2. Optimization Sprint — overhaul listings, fix account health, restructure ads\n3. Growth Campaigns — targeted advertising, promotions, new product launches\n4. Scale & Report — monthly reporting with P&L analysis and recommendations",
+      "metadata": {
+        "source_page": "service-ecommerce",
+        "category": "service-process",
+        "service_name": "E-Commerce Management",
+        "section_title": "11. Service: E-Commerce Management",
+        "subsection_title": "Process (4 steps)"
+      }
+    },
+    {
+      "chunk_id": "chunk_078",
+      "text": "11. Service: E-Commerce Management — Typical 90-Day Growth Trajectory\n\n- **Month 1 (Audit & Fix):** Listing corrections, SEO overhaul, structural fixes → traffic increase\n- **Month 2 (Optimize & Launch):** PPC restructuring, A+ content, review systems → conversion increase\n- **Month 3 (Scale & Profit):** Aggressive ad scaling, external traffic, catalog expansion → revenue increase",
+      "metadata": {
+        "source_page": "service-ecommerce",
+        "category": "general",
+        "service_name": "E-Commerce Management",
+        "section_title": "11. Service: E-Commerce Management",
+        "subsection_title": "Typical 90-Day Growth Trajectory"
+      }
+    },
+    {
+      "chunk_id": "chunk_079",
+      "text": "11. Service: E-Commerce Management — Comparison: DIY vs In-House vs Phantoms\n\n| Criteria | DIY Management | Hiring In-House | Phantom Workspace |\n|---|---|---|---|\n| Cost | Your time | $80k+/year | Fixed monthly retainer |\n| Setup Time | Months of learning | 3-6 months to hire & train | Ready in 7 days |\n| Platform Expertise | Limited/guesswork | Usually 1-2 platforms | Specialists per platform |\n| Ad Management | Basic auto-campaigns | Manual bidding | AI + manual optimization |\n| Reporting | Native dashboards only | Basic spreadsheets | Custom live dashboards |\n| Scalability | Capped by your hours | Requires more hires | Infinite scale |",
+      "metadata": {
+        "source_page": "service-ecommerce",
+        "category": "general",
+        "service_name": "E-Commerce Management",
+        "section_title": "11. Service: E-Commerce Management",
+        "subsection_title": "Comparison: DIY vs In-House vs Phantoms"
+      }
+    },
+    {
+      "chunk_id": "chunk_080",
+      "text": "12. Consolidated FAQ (All Services)\n\n**Q: How long does it take to see SEO/marketing results?**\nA: SEO typically takes 3-6 months for significant organic growth. Paid advertising (PPC) can generate traffic and leads within the first few weeks. Timelines are clarified during the discovery phase.\n\n**Q: How long does website development take?**\nA: Corporate/portfolio websites: 4-6 weeks. Complex web applications or large e-commerce builds: 8-12 weeks.\n\n**Q: Can a non-technical business use Phantoms' AI automation services?**\nA: Yes. Solutions are designed to integrate into existing workflows with no coding required from the client — Phantoms handles architecture, deployment, and maintenance.\n\n**Q: What platforms does Phantoms Workspace manage for e-commerce?**\nA: Amazon, eBay, Etsy, Walmart, Shopify, TikTok Shop, Noon, and Daraz.\n\n**Q: How can I contact Phantoms Workspace?**\nA: Email phantomsworkspace@gmail.com (replies within 24 hours), call/WhatsApp +92 303-9770434 or +92 302-9635988 (Mon-Fri, 9AM-6PM), or visit the office at Street 30, Zikariya Colony, Multan.\n\n**Q: What services does Phantoms Workspace offer?**\nA: Website Development, App Development, AI Automation, SEO & Marketing, Digital Marketing, Graphic Designing, Video Editing, and E-Commerce Management.\n\n**Q: Who leads Phantoms Workspace?**\nA: Muhammad Hamza (CEO & Founder) and Wize Imran (Director).",
+      "metadata": {
+        "source_page": "faq",
+        "category": "faq",
+        "service_name": null,
+        "section_title": "12. Consolidated FAQ (All Services)",
+        "subsection_title": null
+      }
+    },
+    {
+      "chunk_id": "chunk_081",
+      "text": "12. Consolidated FAQ (All Services) — FAQs Collapsed on the Website (exact answer not published — use these safe fallback answers)\n\nThe website lists these questions but their answers are hidden inside accordions that were not expanded/visible in the source content. Do not guess specifics — use the fallback response below and direct the user to contact the team.\n\n- **Do you provide custom packages?** → Fallback: \"Yes, Phantoms Workspace tailors packages to each client's goals and budget. Share your requirements via the contact form or WhatsApp (+92 303-9770434) and the team will put together a custom proposal.\"\n- **What platforms do you advertise on / specialize in?** → Fallback: \"Phantoms Workspace works across Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, and Microsoft Ads, plus SEO and organic channels. For a platform mix suited to your business, contact the team for a strategy call.\"\n- **Is there a setup fee for your services?** → Fallback: \"Fees vary by service and scope. Please contact the team directly for exact pricing and whether a setup fee applies to your project.\"\n- **What's your pricing structure? (Website Development)** → Fallback: \"Pricing depends on project scope and complexity. Contact the team for a custom quote based on your requirements.\"\n- **Do you build on WordPress?** → Fallback: \"Phantoms Workspace primarily builds with modern frameworks like React and Next.js, but can discuss WordPress or other platform needs — reach out to confirm fit for your project.\"\n- **Will my site be mobile-friendly?** → Fallback: \"Yes — all websites built by Phantoms Workspace are mobile-first and fully responsive by default.\"\n- **Can you redesign my existing website?** → Fallback: \"Yes, Phantoms Workspace offers website redesigns in addition to new builds. Contact the team with your current site for an assessment.\"\n- **Do you provide hosting and maintenance?** → Fallback: \"Phantoms Workspace offers post-launch support and maintenance as part of its 'Growth & Support' process stage. Contact the team to confirm hosting arrangements for your project.\"\n- **How long does AI implementation take?** → Fallback: \"Timelines depend on the complexity of the workflow being automated — Phantoms Workspace generally deploys custom AI systems in weeks, not months. Contact the team for a project-specific estimate.\"\n- **Is our data secure? (AI Automation)** → Fallback: \"Yes — Phantoms Workspace follows enterprise-grade security practices including data privacy controls, audit trails, and compliance-ready implementations for AI deployments.\"\n- **Do you provide ongoing support? (AI Automation)** → Fallback: \"Yes, ongoing support and continuous model improvement are part of the AI Automation service (Deploy & Monitor stage).\"\n- **Can this integrate with our existing tools? (AI Automation)** → Fallback: \"Yes — solutions are designed to integrate with your existing tech stack. Share your current tools with the team to confirm compatibility.\"\n- **What makes your AI solutions different?** → Fallback: \"Unlike off-the-shelf tools or hiring in-house, Phantoms Workspace builds custom AI systems tailored to your specific workflows, deployed in weeks, and continuously self-improving. See the 'Phantom Difference' comparison in the AI Automation section.\"\n- **Will I own my ad accounts and data? (Digital Marketing)** → Fallback: \"Please confirm ad account and data ownership terms directly with the Phantoms Workspace team, as this is typically outlined in the service agreement.\"\n- **Do you offer custom packages? (Digital Marketing)** → Same fallback as above (custom packages).\n- **Can you work with my in-house team? (Digital Marketing)** → Fallback: \"Yes, Phantoms Workspace can collaborate alongside an existing in-house marketing team — contact them to discuss how a collaborative setup would work.\"",
+      "metadata": {
+        "source_page": "faq",
+        "category": "faq",
+        "service_name": null,
+        "section_title": "12. Consolidated FAQ (All Services)",
+        "subsection_title": "FAQs Collapsed on the Website (exact answer not published — use these safe fallback answers)"
+      }
+    },
+    {
+      "chunk_id": "chunk_082",
+      "text": "12. Consolidated FAQ (All Services) — Pricing — Standing Instruction for the Chatbot\n\nNo exact prices, packages, or dollar figures are published anywhere on the Phantoms Workspace website. **The chatbot must never invent or estimate a price.** For any pricing question, respond that pricing depends on project scope and direct the user to the contact form, email (phantomsworkspace@gmail.com), or WhatsApp (+92 303-9770434) for a custom quote.",
+      "metadata": {
+        "source_page": "faq",
+        "category": "pricing-timeline",
+        "service_name": null,
+        "section_title": "12. Consolidated FAQ (All Services)",
+        "subsection_title": "Pricing — Standing Instruction for the Chatbot"
+      }
+    },
+    {
+      "chunk_id": "chunk_083",
+      "text": "12. Consolidated FAQ (All Services) — Stats/Metrics — Standing Instruction for the Chatbot\n\nSeveral performance numbers on the website (e.g., traffic increase %, ROAS multiples, revenue increase %) are displayed as animated counters that count up from 0 to a final value in the browser. The exact final figures were not captured in the source content used to build this knowledge base. **Do not state these as confirmed exact numbers.** When asked for specific stats not listed elsewhere in this document, respond qualitatively (e.g., \"clients have seen significant traffic and revenue growth — contact the team for detailed case study numbers\") rather than citing a fabricated percentage.",
+      "metadata": {
+        "source_page": "faq",
+        "category": "pricing-timeline",
+        "service_name": null,
+        "section_title": "12. Consolidated FAQ (All Services)",
+        "subsection_title": "Stats/Metrics — Standing Instruction for the Chatbot"
+      }
+    },
+    {
+      "chunk_id": "chunk_084",
+      "text": "13. Suggested Metadata Tags for Chunking (for embedding pipeline)\n\nWhen splitting this document into chunks for a vector database, consider tagging each chunk with:\n- `source_page`: home | about | clients | contact | service-web-dev | service-app-dev | service-ai-automation | service-seo | service-digital-marketing | service-video-editing | service-graphic-design | service-ecommerce\n- `category`: company-info | leadership | values | service-overview | service-process | service-tools | pricing-timeline | testimonial | faq | contact-info\n- `service_name` (where applicable): matches one of the 8 services above\n\nThis will let your chatbot filter/retrieve more precisely (e.g., \"only search FAQ chunks\" or \"only search the AI Automation service chunks\") in addition to plain semantic similarity search.",
+      "metadata": {
+        "source_page": "meta",
+        "category": "general",
+        "service_name": null,
+        "section_title": "13. Suggested Metadata Tags for Chunking (for embedding pipeline)"
+      }
+    }
+  ]
+}
